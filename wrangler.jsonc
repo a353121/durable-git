@@ -29,7 +29,7 @@
   //  { "binding": "PACK_CACHE", "bucket_name": "dgit-pack-cache" }
   //],
   "vars": {
-    "SITE_NAME": "durable-git.a353121.workers.dev/",
+    "SITE_NAME": "durable-git.a353121.workers.dev",
     "SITE_DESC": "a fast webinterface for the git dscm, on Cloudflare",
     "SITE_OWNER": "a353121"
   }
