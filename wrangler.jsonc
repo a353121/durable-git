@@ -29,9 +29,9 @@
   //  { "binding": "PACK_CACHE", "bucket_name": "dgit-pack-cache" }
   //],
   "vars": {
-    "SITE_NAME": "git.littledivy.com",
+    "SITE_NAME": "durable-git.a353121.workers.dev/",
     "SITE_DESC": "a fast webinterface for the git dscm, on Cloudflare",
-    "SITE_OWNER": "divy"
+    "SITE_OWNER": "a353121"
   }
   // Push auth: run `wrangler secret put GIT_TOKEN` (use .dev.vars locally).
 }
